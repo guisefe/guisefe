@@ -1,6 +1,6 @@
 # Guilherme Senis
 
-**Data & AI Engineer** building reliable systems for AI agents, RAG and data-intensive products.
+**Software & AI Engineer** building reliable systems for AI agents, RAG and data-intensive products.
 
 I combine data engineering, backend development and applied AI to turn models into systems that are testable, secure and useful in real workflows. My work is grounded in clear boundaries: LLMs handle probabilistic tasks; deterministic software controls data access, business rules and critical decisions.
 
